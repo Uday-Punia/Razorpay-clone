@@ -1,0 +1,29 @@
+{
+  "name": "razorpay_tailwind_css",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type" :"module",
+  "scripts": {
+    "build" : "postcss styles.css -o dist/styles.css",
+    "watch" : "postcss styles.css -o dist/style.css --watch"
+    
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Uday-Punia/Razorpay-clone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Uday-Punia/Razorpay-clone/issues"
+  },
+  "homepage": "https://github.com/Uday-Punia/Razorpay-clone#readme",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1",
+    "tailwindcss": "^4.1.17"
+  }
+}
